@@ -1,0 +1,15 @@
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\bin\Debug\net10.0\GenericCollection.exe
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\bin\Debug\net10.0\GenericCollection.deps.json
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\bin\Debug\net10.0\GenericCollection.runtimeconfig.json
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\bin\Debug\net10.0\GenericCollection.dll
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\bin\Debug\net10.0\GenericCollection.pdb
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.GeneratedMSBuildEditorConfig.editorconfig
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.AssemblyInfoInputs.cache
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.AssemblyInfo.cs
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.csproj.CoreCompileInputs.cache
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.sourcelink.json
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.dll
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\refint\GenericCollection.dll
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.pdb
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\GenericCollection.genruntimeconfig.cache
+D:\BT_Generic_collection\BT-Generic-collection\GenericCollection\obj\Debug\net10.0\ref\GenericCollection.dll
